@@ -1,0 +1,42 @@
+# Relative paths start from the project root.
+paths:
+  data: data
+  models: models
+  results: results
+
+# GRID talkers. No talker appears in more than one group, so every result is
+# for people the models have never seen or heard.
+talkers:
+  train: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  val: [15, 17]              # chooses the best epoch and the features
+  tune: [16, 19]             # chooses the fusion weights
+  test: [1, 2, 20, 22]       # used once, by scripts/evaluate.py
+  babble_dev: [13, 24, 31, 32, 33, 34]    # mixed together as noise for train, val and tune
+  babble_test: [25, 26, 27, 28, 29, 30]   # mixed together as noise for test
+
+window_frames: 20            # video frames per example, centred on the letter (20 = 0.8 s)
+
+audio:
+  frame_ms: 25
+  shift_ms: 15
+  channels: 20               # mel filterbank channels
+  ceps: 13                   # cepstral coefficients kept, or null for log-mel
+  deltas: 0                  # 0, 1 (+ delta) or 2 (+ delta-delta), stacked as channels
+
+video:
+  feature: dct               # "dct" or "pixels"
+  size: [32, 32]             # (width, height) the mouth is resized to
+  n: 3                       # DCT only: keep coefficients with row + column < n
+  pca: null                  # number of principal components, or null for none
+  deltas: 2
+
+noise:
+  snrs: [clean, 20, 10, 5, 0, -5, -10]    # test conditions in dB
+  train_snr: [0, 20]         # range for the noisy training copies
+  noisy_copies: 2            # noisy copies of each training example
+
+training:
+  epochs: 50
+  batch_size: 64
+  learning_rate: 0.001
+  seeds: [1, 2, 3]

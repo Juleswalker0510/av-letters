@@ -1,0 +1,12 @@
+imageio-ffmpeg==0.5.1
+matplotlib==3.9.4
+numpy==2.0.2
+opencv-python==4.10.0.84    # version 5 has no Haar face detector
+pandas==2.2.3
+PyYAML==6.0.2
+scipy==1.13.1
+torch>=2.4                  # for a GPU, install it first: see the README
+
+# Tests and notebooks
+jupyter==1.1.1
+pytest==8.3.4
