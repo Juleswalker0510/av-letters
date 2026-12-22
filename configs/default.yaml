@@ -28,7 +28,7 @@ video:
   size: [32, 32]             # (width, height) the mouth is resized to
   n: 3                       # DCT only: keep coefficients with row + column < n
   pca: null                  # number of principal components, or null for none
-  deltas: 2
+  deltas: 1
 
 noise:
   snrs: [clean, 20, 10, 5, 0, -5, -10]    # test conditions in dB
