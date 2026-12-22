@@ -87,7 +87,7 @@ def main() -> None:
                             "accuracy": (guesses[own] == test.labels[own]).mean(),
                         }
                     )
-                if snr == CONFUSION_SNR and system in (MODELS["audio_noisy"], MODELS["video"], ADAPTIVE):
+                if snr == CONFUSION_SNR and system in (MODELS["audio_noisy"], MODELS["video"], FIXED):
                     counts = confusions.setdefault(system, np.zeros((len(LETTERS), len(LETTERS))))
                     np.add.at(counts, (test.labels, guesses), 1)
 
@@ -103,7 +103,7 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     results.to_csv(out / "test_accuracy.csv", index=False, float_format="%.4f")
     (out / "fusion_weights.json").write_text(json.dumps(weights, indent=2))
-    plot_noise_curves(mean, spread, [MODELS["audio_noisy"], MODELS["video"], ADAPTIVE], out / "noise_curves.png")
+    plot_noise_curves(mean, spread, [MODELS["audio_noisy"], MODELS["video"], FIXED], out / "noise_curves.png")
     if confusions:
         plot_confusions(confusions, LETTERS, out / "confusions_0dB.png")
     if not args.no_readme:
