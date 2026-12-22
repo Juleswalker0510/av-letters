@@ -117,7 +117,8 @@ def prepare_talker(talker: int, archive: Path, alignments: dict, window: int, ou
 def joined_speech(archive: zipfile.ZipFile, talker: int, seconds: float) -> np.ndarray:
     """At least ``seconds`` of one talker's speech, joined end to end, at 16 kHz."""
     names = sorted(
-        n for n in archive.namelist() if n.endswith(".wav") and PurePosixPath(n).parent.name == f"s{talker}"
+        n for n in archive.namelist()
+        if n.endswith(".wav") and "__MACOSX" not in n and PurePosixPath(n).parent.name == f"s{talker}"
     )
     pieces, total = [], 0
     for name in names:
