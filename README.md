@@ -2,10 +2,17 @@
 
 Recognises spoken letters in noise by combining what a person says with how their lips move.
 
-<!-- TODO: headline sentence once you have results, e.g. "At -5 dB, adding lip-reading raised accuracy from X% to Y%". -->
+**In loud background chatter (-5 dB), adding lip-reading doubled accuracy from 21% to 42% on people the system had never seen or heard.**
 
 <!-- results:start -->
-*Run `python scripts/evaluate.py` to fill in this table.*
+| System | clean | 20 dB | 10 dB | 5 dB | 0 dB | -5 dB | -10 dB |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Audio, trained on clean speech | 81.8 | 71.0 | 47.8 | 33.0 | 20.9 | 12.0 | 7.1 |
+| Audio, trained with noise | 81.9 | 79.9 | 70.2 | 58.0 | 39.8 | 21.0 | 9.6 |
+| Video | 33.1 | 33.1 | 33.1 | 33.1 | 33.1 | 33.1 | 33.1 |
+| Audio + video, equal weights | **84.9** | **83.6** | **76.8** | **68.2** | **54.9** | 41.0 | 31.2 |
+| Audio + video, fixed weight | 83.7 | 82.6 | 75.7 | 67.1 | 54.2 | **42.0** | **33.2** |
+| Audio + video, adaptive weight | 84.1 | 82.9 | 76.0 | 67.3 | 54.1 | **42.0** | **33.2** |
 <!-- results:end -->
 
 *Percentage of letters recognised for four people the models never saw or heard in training, averaged over three training runs. Lower dB means louder noise. Guessing at random scores 4%.*
@@ -39,13 +46,12 @@ B and D sound alike in a noisy room but look different on the lips. This project
 
 **What I learned**
 
-<!-- TODO: write this from your own results. Prompts:
-- At what noise level does lip-reading start to help, and by how much?
-- Does training with noise matter more than adding video?
-- Do the tuned weights beat equal weights? Is adaptive worth it over fixed?
-- Which letters does each stream confuse, and which does fusion fix?
-- How different are the four test talkers? See results/test_accuracy.csv.
--->
+- **Lip-reading helps most when the audio is worst.** It added 2 points on clean speech, 14 at 0 dB and 21 at -5 dB. At -10 dB the audio was so poor that the combined system only matched video alone (33%).
+- **Training with noise and adding video solve different problems.** At 10 dB, noise training gained 22 points and video 5.5. At -5 dB, noise training gained 9 and video 21. Noise training cost nothing on clean speech.
+- **Tuning the fusion wasn't worth it.** Equal weights did about as well as the tuned and adaptive rules. The people used for tuning were easier to lip-read than the test talkers (45% vs 33%), so the tuned weights didn't fully carry over.
+- **The two streams make different mistakes.** In noise, the audio model rarely recognises B and mixes up M and N. Video is much better on B and M, but can't separate P from B, because only the voice differs.
+
+**Limitations:** there are only four test talkers, and results vary between people. The noise is simulated babble added to studio recordings, and the letters come from fixed-format sentences.
 
 ## How to run it
 

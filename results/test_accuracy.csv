@@ -1,0 +1,505 @@
+system,noise,seed,talker,accuracy
+"Audio, trained on clean speech",clean,1,1,0.8150
+"Audio, trained on clean speech",clean,1,2,0.9410
+"Audio, trained on clean speech",clean,1,20,0.6940
+"Audio, trained on clean speech",clean,1,22,0.8310
+"Audio, trained with noise",clean,1,1,0.7770
+"Audio, trained with noise",clean,1,2,0.9490
+"Audio, trained with noise",clean,1,20,0.7160
+"Audio, trained with noise",clean,1,22,0.8260
+Video,clean,1,1,0.2610
+Video,clean,1,2,0.3970
+Video,clean,1,20,0.3320
+Video,clean,1,22,0.3630
+"Audio + video, equal weights",clean,1,1,0.8100
+"Audio + video, equal weights",clean,1,2,0.9710
+"Audio + video, equal weights",clean,1,20,0.7760
+"Audio + video, equal weights",clean,1,22,0.8630
+"Audio + video, fixed weight",clean,1,1,0.7950
+"Audio + video, fixed weight",clean,1,2,0.9700
+"Audio + video, fixed weight",clean,1,20,0.7790
+"Audio + video, fixed weight",clean,1,22,0.8550
+"Audio + video, adaptive weight",clean,1,1,0.8060
+"Audio + video, adaptive weight",clean,1,2,0.9690
+"Audio + video, adaptive weight",clean,1,20,0.7730
+"Audio + video, adaptive weight",clean,1,22,0.8650
+"Audio, trained on clean speech",20 dB,1,1,0.7190
+"Audio, trained on clean speech",20 dB,1,2,0.8180
+"Audio, trained on clean speech",20 dB,1,20,0.5770
+"Audio, trained on clean speech",20 dB,1,22,0.7420
+"Audio, trained with noise",20 dB,1,1,0.7600
+"Audio, trained with noise",20 dB,1,2,0.9180
+"Audio, trained with noise",20 dB,1,20,0.6960
+"Audio, trained with noise",20 dB,1,22,0.8230
+Video,20 dB,1,1,0.2610
+Video,20 dB,1,2,0.3970
+Video,20 dB,1,20,0.3320
+Video,20 dB,1,22,0.3630
+"Audio + video, equal weights",20 dB,1,1,0.7930
+"Audio + video, equal weights",20 dB,1,2,0.9470
+"Audio + video, equal weights",20 dB,1,20,0.7610
+"Audio + video, equal weights",20 dB,1,22,0.8540
+"Audio + video, fixed weight",20 dB,1,1,0.7840
+"Audio + video, fixed weight",20 dB,1,2,0.9450
+"Audio + video, fixed weight",20 dB,1,20,0.7440
+"Audio + video, fixed weight",20 dB,1,22,0.8460
+"Audio + video, adaptive weight",20 dB,1,1,0.7870
+"Audio + video, adaptive weight",20 dB,1,2,0.9450
+"Audio + video, adaptive weight",20 dB,1,20,0.7570
+"Audio + video, adaptive weight",20 dB,1,22,0.8520
+"Audio, trained on clean speech",10 dB,1,1,0.4190
+"Audio, trained on clean speech",10 dB,1,2,0.5670
+"Audio, trained on clean speech",10 dB,1,20,0.3670
+"Audio, trained on clean speech",10 dB,1,22,0.5780
+"Audio, trained with noise",10 dB,1,1,0.6170
+"Audio, trained with noise",10 dB,1,2,0.8430
+"Audio, trained with noise",10 dB,1,20,0.5680
+"Audio, trained with noise",10 dB,1,22,0.7870
+Video,10 dB,1,1,0.2610
+Video,10 dB,1,2,0.3970
+Video,10 dB,1,20,0.3320
+Video,10 dB,1,22,0.3630
+"Audio + video, equal weights",10 dB,1,1,0.6720
+"Audio + video, equal weights",10 dB,1,2,0.9010
+"Audio + video, equal weights",10 dB,1,20,0.6680
+"Audio + video, equal weights",10 dB,1,22,0.8170
+"Audio + video, fixed weight",10 dB,1,1,0.6650
+"Audio + video, fixed weight",10 dB,1,2,0.8990
+"Audio + video, fixed weight",10 dB,1,20,0.6630
+"Audio + video, fixed weight",10 dB,1,22,0.8070
+"Audio + video, adaptive weight",10 dB,1,1,0.6700
+"Audio + video, adaptive weight",10 dB,1,2,0.9030
+"Audio + video, adaptive weight",10 dB,1,20,0.6630
+"Audio + video, adaptive weight",10 dB,1,22,0.8140
+"Audio, trained on clean speech",5 dB,1,1,0.2510
+"Audio, trained on clean speech",5 dB,1,2,0.4350
+"Audio, trained on clean speech",5 dB,1,20,0.2580
+"Audio, trained on clean speech",5 dB,1,22,0.4280
+"Audio, trained with noise",5 dB,1,1,0.4770
+"Audio, trained with noise",5 dB,1,2,0.7350
+"Audio, trained with noise",5 dB,1,20,0.4180
+"Audio, trained with noise",5 dB,1,22,0.7010
+Video,5 dB,1,1,0.2610
+Video,5 dB,1,2,0.3970
+Video,5 dB,1,20,0.3320
+Video,5 dB,1,22,0.3630
+"Audio + video, equal weights",5 dB,1,1,0.5530
+"Audio + video, equal weights",5 dB,1,2,0.8310
+"Audio + video, equal weights",5 dB,1,20,0.5740
+"Audio + video, equal weights",5 dB,1,22,0.7610
+"Audio + video, fixed weight",5 dB,1,1,0.5500
+"Audio + video, fixed weight",5 dB,1,2,0.8280
+"Audio + video, fixed weight",5 dB,1,20,0.5650
+"Audio + video, fixed weight",5 dB,1,22,0.7480
+"Audio + video, adaptive weight",5 dB,1,1,0.5530
+"Audio + video, adaptive weight",5 dB,1,2,0.8290
+"Audio + video, adaptive weight",5 dB,1,20,0.5660
+"Audio + video, adaptive weight",5 dB,1,22,0.7560
+"Audio, trained on clean speech",0 dB,1,1,0.1330
+"Audio, trained on clean speech",0 dB,1,2,0.2780
+"Audio, trained on clean speech",0 dB,1,20,0.1860
+"Audio, trained on clean speech",0 dB,1,22,0.2920
+"Audio, trained with noise",0 dB,1,1,0.2880
+"Audio, trained with noise",0 dB,1,2,0.5440
+"Audio, trained with noise",0 dB,1,20,0.2480
+"Audio, trained with noise",0 dB,1,22,0.5190
+Video,0 dB,1,1,0.2610
+Video,0 dB,1,2,0.3970
+Video,0 dB,1,20,0.3320
+Video,0 dB,1,22,0.3630
+"Audio + video, equal weights",0 dB,1,1,0.4060
+"Audio + video, equal weights",0 dB,1,2,0.6830
+"Audio + video, equal weights",0 dB,1,20,0.4440
+"Audio + video, equal weights",0 dB,1,22,0.6460
+"Audio + video, fixed weight",0 dB,1,1,0.4060
+"Audio + video, fixed weight",0 dB,1,2,0.6880
+"Audio + video, fixed weight",0 dB,1,20,0.4480
+"Audio + video, fixed weight",0 dB,1,22,0.6240
+"Audio + video, adaptive weight",0 dB,1,1,0.4040
+"Audio + video, adaptive weight",0 dB,1,2,0.6830
+"Audio + video, adaptive weight",0 dB,1,20,0.4440
+"Audio + video, adaptive weight",0 dB,1,22,0.6280
+"Audio, trained on clean speech",-5 dB,1,1,0.0760
+"Audio, trained on clean speech",-5 dB,1,2,0.1450
+"Audio, trained on clean speech",-5 dB,1,20,0.1030
+"Audio, trained on clean speech",-5 dB,1,22,0.1770
+"Audio, trained with noise",-5 dB,1,1,0.1390
+"Audio, trained with noise",-5 dB,1,2,0.2870
+"Audio, trained with noise",-5 dB,1,20,0.1220
+"Audio, trained with noise",-5 dB,1,22,0.2890
+Video,-5 dB,1,1,0.2610
+Video,-5 dB,1,2,0.3970
+Video,-5 dB,1,20,0.3320
+Video,-5 dB,1,22,0.3630
+"Audio + video, equal weights",-5 dB,1,1,0.2860
+"Audio + video, equal weights",-5 dB,1,2,0.5250
+"Audio + video, equal weights",-5 dB,1,20,0.3440
+"Audio + video, equal weights",-5 dB,1,22,0.4890
+"Audio + video, fixed weight",-5 dB,1,1,0.3000
+"Audio + video, fixed weight",-5 dB,1,2,0.5270
+"Audio + video, fixed weight",-5 dB,1,20,0.3640
+"Audio + video, fixed weight",-5 dB,1,22,0.4960
+"Audio + video, adaptive weight",-5 dB,1,1,0.3050
+"Audio + video, adaptive weight",-5 dB,1,2,0.5280
+"Audio + video, adaptive weight",-5 dB,1,20,0.3640
+"Audio + video, adaptive weight",-5 dB,1,22,0.5000
+"Audio, trained on clean speech",-10 dB,1,1,0.0520
+"Audio, trained on clean speech",-10 dB,1,2,0.0800
+"Audio, trained on clean speech",-10 dB,1,20,0.0630
+"Audio, trained on clean speech",-10 dB,1,22,0.0970
+"Audio, trained with noise",-10 dB,1,1,0.0670
+"Audio, trained with noise",-10 dB,1,2,0.1420
+"Audio, trained with noise",-10 dB,1,20,0.0610
+"Audio, trained with noise",-10 dB,1,22,0.1180
+Video,-10 dB,1,1,0.2610
+Video,-10 dB,1,2,0.3970
+Video,-10 dB,1,20,0.3320
+Video,-10 dB,1,22,0.3630
+"Audio + video, equal weights",-10 dB,1,1,0.2160
+"Audio + video, equal weights",-10 dB,1,2,0.3800
+"Audio + video, equal weights",-10 dB,1,20,0.2730
+"Audio + video, equal weights",-10 dB,1,22,0.3580
+"Audio + video, fixed weight",-10 dB,1,1,0.2330
+"Audio + video, fixed weight",-10 dB,1,2,0.4020
+"Audio + video, fixed weight",-10 dB,1,20,0.2940
+"Audio + video, fixed weight",-10 dB,1,22,0.3800
+"Audio + video, adaptive weight",-10 dB,1,1,0.2250
+"Audio + video, adaptive weight",-10 dB,1,2,0.3980
+"Audio + video, adaptive weight",-10 dB,1,20,0.2980
+"Audio + video, adaptive weight",-10 dB,1,22,0.3740
+"Audio, trained on clean speech",clean,2,1,0.7920
+"Audio, trained on clean speech",clean,2,2,0.9510
+"Audio, trained on clean speech",clean,2,20,0.6980
+"Audio, trained on clean speech",clean,2,22,0.8370
+"Audio, trained with noise",clean,2,1,0.8180
+"Audio, trained with noise",clean,2,2,0.9520
+"Audio, trained with noise",clean,2,20,0.6900
+"Audio, trained with noise",clean,2,22,0.8170
+Video,clean,2,1,0.2250
+Video,clean,2,2,0.3600
+Video,clean,2,20,0.3360
+Video,clean,2,22,0.3760
+"Audio + video, equal weights",clean,2,1,0.8530
+"Audio + video, equal weights",clean,2,2,0.9560
+"Audio + video, equal weights",clean,2,20,0.7310
+"Audio + video, equal weights",clean,2,22,0.8570
+"Audio + video, fixed weight",clean,2,1,0.8310
+"Audio + video, fixed weight",clean,2,2,0.9490
+"Audio + video, fixed weight",clean,2,20,0.7290
+"Audio + video, fixed weight",clean,2,22,0.8370
+"Audio + video, adaptive weight",clean,2,1,0.8240
+"Audio + video, adaptive weight",clean,2,2,0.9480
+"Audio + video, adaptive weight",clean,2,20,0.7200
+"Audio + video, adaptive weight",clean,2,22,0.8330
+"Audio, trained on clean speech",20 dB,2,1,0.6850
+"Audio, trained on clean speech",20 dB,2,2,0.8400
+"Audio, trained on clean speech",20 dB,2,20,0.5380
+"Audio, trained on clean speech",20 dB,2,22,0.7480
+"Audio, trained with noise",20 dB,2,1,0.7990
+"Audio, trained with noise",20 dB,2,2,0.9290
+"Audio, trained with noise",20 dB,2,20,0.6610
+"Audio, trained with noise",20 dB,2,22,0.8410
+Video,20 dB,2,1,0.2250
+Video,20 dB,2,2,0.3600
+Video,20 dB,2,20,0.3360
+Video,20 dB,2,22,0.3760
+"Audio + video, equal weights",20 dB,2,1,0.8370
+"Audio + video, equal weights",20 dB,2,2,0.9550
+"Audio + video, equal weights",20 dB,2,20,0.7100
+"Audio + video, equal weights",20 dB,2,22,0.8680
+"Audio + video, fixed weight",20 dB,2,1,0.8320
+"Audio + video, fixed weight",20 dB,2,2,0.9440
+"Audio + video, fixed weight",20 dB,2,20,0.7030
+"Audio + video, fixed weight",20 dB,2,22,0.8550
+"Audio + video, adaptive weight",20 dB,2,1,0.8270
+"Audio + video, adaptive weight",20 dB,2,2,0.9400
+"Audio + video, adaptive weight",20 dB,2,20,0.7000
+"Audio + video, adaptive weight",20 dB,2,22,0.8530
+"Audio, trained on clean speech",10 dB,2,1,0.4230
+"Audio, trained on clean speech",10 dB,2,2,0.6020
+"Audio, trained on clean speech",10 dB,2,20,0.3330
+"Audio, trained on clean speech",10 dB,2,22,0.5700
+"Audio, trained with noise",10 dB,2,1,0.6870
+"Audio, trained with noise",10 dB,2,2,0.8440
+"Audio, trained with noise",10 dB,2,20,0.5240
+"Audio, trained with noise",10 dB,2,22,0.7930
+Video,10 dB,2,1,0.2250
+Video,10 dB,2,2,0.3600
+Video,10 dB,2,20,0.3360
+Video,10 dB,2,22,0.3760
+"Audio + video, equal weights",10 dB,2,1,0.7460
+"Audio + video, equal weights",10 dB,2,2,0.9000
+"Audio + video, equal weights",10 dB,2,20,0.6280
+"Audio + video, equal weights",10 dB,2,22,0.8370
+"Audio + video, fixed weight",10 dB,2,1,0.7190
+"Audio + video, fixed weight",10 dB,2,2,0.8940
+"Audio + video, fixed weight",10 dB,2,20,0.6300
+"Audio + video, fixed weight",10 dB,2,22,0.8200
+"Audio + video, adaptive weight",10 dB,2,1,0.7150
+"Audio + video, adaptive weight",10 dB,2,2,0.8860
+"Audio + video, adaptive weight",10 dB,2,20,0.6240
+"Audio + video, adaptive weight",10 dB,2,22,0.8140
+"Audio, trained on clean speech",5 dB,2,1,0.2560
+"Audio, trained on clean speech",5 dB,2,2,0.4380
+"Audio, trained on clean speech",5 dB,2,20,0.2310
+"Audio, trained on clean speech",5 dB,2,22,0.4220
+"Audio, trained with noise",5 dB,2,1,0.5030
+"Audio, trained with noise",5 dB,2,2,0.7300
+"Audio, trained with noise",5 dB,2,20,0.3850
+"Audio, trained with noise",5 dB,2,22,0.7160
+Video,5 dB,2,1,0.2250
+Video,5 dB,2,2,0.3600
+Video,5 dB,2,20,0.3360
+Video,5 dB,2,22,0.3760
+"Audio + video, equal weights",5 dB,2,1,0.6070
+"Audio + video, equal weights",5 dB,2,2,0.8380
+"Audio + video, equal weights",5 dB,2,20,0.5220
+"Audio + video, equal weights",5 dB,2,22,0.7760
+"Audio + video, fixed weight",5 dB,2,1,0.5990
+"Audio + video, fixed weight",5 dB,2,2,0.8270
+"Audio + video, fixed weight",5 dB,2,20,0.5290
+"Audio + video, fixed weight",5 dB,2,22,0.7510
+"Audio + video, adaptive weight",5 dB,2,1,0.5900
+"Audio + video, adaptive weight",5 dB,2,2,0.8210
+"Audio + video, adaptive weight",5 dB,2,20,0.5360
+"Audio + video, adaptive weight",5 dB,2,22,0.7440
+"Audio, trained on clean speech",0 dB,2,1,0.1350
+"Audio, trained on clean speech",0 dB,2,2,0.2850
+"Audio, trained on clean speech",0 dB,2,20,0.1700
+"Audio, trained on clean speech",0 dB,2,22,0.2750
+"Audio, trained with noise",0 dB,2,1,0.2820
+"Audio, trained with noise",0 dB,2,2,0.5140
+"Audio, trained with noise",0 dB,2,20,0.2510
+"Audio, trained with noise",0 dB,2,22,0.5120
+Video,0 dB,2,1,0.2250
+Video,0 dB,2,2,0.3600
+Video,0 dB,2,20,0.3360
+Video,0 dB,2,22,0.3760
+"Audio + video, equal weights",0 dB,2,1,0.4190
+"Audio + video, equal weights",0 dB,2,2,0.6970
+"Audio + video, equal weights",0 dB,2,20,0.4240
+"Audio + video, equal weights",0 dB,2,22,0.6330
+"Audio + video, fixed weight",0 dB,2,1,0.4110
+"Audio + video, fixed weight",0 dB,2,2,0.6900
+"Audio + video, fixed weight",0 dB,2,20,0.4290
+"Audio + video, fixed weight",0 dB,2,22,0.6230
+"Audio + video, adaptive weight",0 dB,2,1,0.4070
+"Audio + video, adaptive weight",0 dB,2,2,0.6860
+"Audio + video, adaptive weight",0 dB,2,20,0.4280
+"Audio + video, adaptive weight",0 dB,2,22,0.6160
+"Audio, trained on clean speech",-5 dB,2,1,0.0750
+"Audio, trained on clean speech",-5 dB,2,2,0.1540
+"Audio, trained on clean speech",-5 dB,2,20,0.1020
+"Audio, trained on clean speech",-5 dB,2,22,0.1680
+"Audio, trained with noise",-5 dB,2,1,0.1140
+"Audio, trained with noise",-5 dB,2,2,0.2940
+"Audio, trained with noise",-5 dB,2,20,0.1460
+"Audio, trained with noise",-5 dB,2,22,0.2700
+Video,-5 dB,2,1,0.2250
+Video,-5 dB,2,2,0.3600
+Video,-5 dB,2,20,0.3360
+Video,-5 dB,2,22,0.3760
+"Audio + video, equal weights",-5 dB,2,1,0.2620
+"Audio + video, equal weights",-5 dB,2,2,0.5180
+"Audio + video, equal weights",-5 dB,2,20,0.3210
+"Audio + video, equal weights",-5 dB,2,22,0.4660
+"Audio + video, fixed weight",-5 dB,2,1,0.2790
+"Audio + video, fixed weight",-5 dB,2,2,0.5240
+"Audio + video, fixed weight",-5 dB,2,20,0.3390
+"Audio + video, fixed weight",-5 dB,2,22,0.4860
+"Audio + video, adaptive weight",-5 dB,2,1,0.2760
+"Audio + video, adaptive weight",-5 dB,2,2,0.5300
+"Audio + video, adaptive weight",-5 dB,2,20,0.3450
+"Audio + video, adaptive weight",-5 dB,2,22,0.4850
+"Audio, trained on clean speech",-10 dB,2,1,0.0530
+"Audio, trained on clean speech",-10 dB,2,2,0.0820
+"Audio, trained on clean speech",-10 dB,2,20,0.0620
+"Audio, trained on clean speech",-10 dB,2,22,0.0810
+"Audio, trained with noise",-10 dB,2,1,0.0460
+"Audio, trained with noise",-10 dB,2,2,0.1430
+"Audio, trained with noise",-10 dB,2,20,0.0730
+"Audio, trained with noise",-10 dB,2,22,0.1070
+Video,-10 dB,2,1,0.2250
+Video,-10 dB,2,2,0.3600
+Video,-10 dB,2,20,0.3360
+Video,-10 dB,2,22,0.3760
+"Audio + video, equal weights",-10 dB,2,1,0.1850
+"Audio + video, equal weights",-10 dB,2,2,0.3780
+"Audio + video, equal weights",-10 dB,2,20,0.2710
+"Audio + video, equal weights",-10 dB,2,22,0.3180
+"Audio + video, fixed weight",-10 dB,2,1,0.2120
+"Audio + video, fixed weight",-10 dB,2,2,0.4000
+"Audio + video, fixed weight",-10 dB,2,20,0.2930
+"Audio + video, fixed weight",-10 dB,2,22,0.3500
+"Audio + video, adaptive weight",-10 dB,2,1,0.2110
+"Audio + video, adaptive weight",-10 dB,2,2,0.4120
+"Audio + video, adaptive weight",-10 dB,2,20,0.2980
+"Audio + video, adaptive weight",-10 dB,2,22,0.3610
+"Audio, trained on clean speech",clean,3,1,0.8170
+"Audio, trained on clean speech",clean,3,2,0.9340
+"Audio, trained on clean speech",clean,3,20,0.6840
+"Audio, trained on clean speech",clean,3,22,0.8250
+"Audio, trained with noise",clean,3,1,0.7950
+"Audio, trained with noise",clean,3,2,0.9410
+"Audio, trained with noise",clean,3,20,0.7100
+"Audio, trained with noise",clean,3,22,0.8350
+Video,clean,3,1,0.2430
+Video,clean,3,2,0.3530
+Video,clean,3,20,0.3500
+Video,clean,3,22,0.3770
+"Audio + video, equal weights",clean,3,1,0.8160
+"Audio + video, equal weights",clean,3,2,0.9550
+"Audio + video, equal weights",clean,3,20,0.7540
+"Audio + video, equal weights",clean,3,22,0.8420
+"Audio + video, fixed weight",clean,3,1,0.7960
+"Audio + video, fixed weight",clean,3,2,0.9380
+"Audio + video, fixed weight",clean,3,20,0.7410
+"Audio + video, fixed weight",clean,3,22,0.8250
+"Audio + video, adaptive weight",clean,3,1,0.8170
+"Audio + video, adaptive weight",clean,3,2,0.9520
+"Audio + video, adaptive weight",clean,3,20,0.7500
+"Audio + video, adaptive weight",clean,3,22,0.8400
+"Audio, trained on clean speech",20 dB,3,1,0.7120
+"Audio, trained on clean speech",20 dB,3,2,0.8370
+"Audio, trained on clean speech",20 dB,3,20,0.5650
+"Audio, trained on clean speech",20 dB,3,22,0.7340
+"Audio, trained with noise",20 dB,3,1,0.7660
+"Audio, trained with noise",20 dB,3,2,0.9130
+"Audio, trained with noise",20 dB,3,20,0.6580
+"Audio, trained with noise",20 dB,3,22,0.8180
+Video,20 dB,3,1,0.2430
+Video,20 dB,3,2,0.3530
+Video,20 dB,3,20,0.3500
+Video,20 dB,3,22,0.3770
+"Audio + video, equal weights",20 dB,3,1,0.8010
+"Audio + video, equal weights",20 dB,3,2,0.9360
+"Audio + video, equal weights",20 dB,3,20,0.7370
+"Audio + video, equal weights",20 dB,3,22,0.8370
+"Audio + video, fixed weight",20 dB,3,1,0.7770
+"Audio + video, fixed weight",20 dB,3,2,0.9270
+"Audio + video, fixed weight",20 dB,3,20,0.7270
+"Audio + video, fixed weight",20 dB,3,22,0.8330
+"Audio + video, adaptive weight",20 dB,3,1,0.7920
+"Audio + video, adaptive weight",20 dB,3,2,0.9330
+"Audio + video, adaptive weight",20 dB,3,20,0.7320
+"Audio + video, adaptive weight",20 dB,3,22,0.8350
+"Audio, trained on clean speech",10 dB,3,1,0.4180
+"Audio, trained on clean speech",10 dB,3,2,0.6030
+"Audio, trained on clean speech",10 dB,3,20,0.3240
+"Audio, trained on clean speech",10 dB,3,22,0.5270
+"Audio, trained with noise",10 dB,3,1,0.6040
+"Audio, trained with noise",10 dB,3,2,0.8480
+"Audio, trained with noise",10 dB,3,20,0.5310
+"Audio, trained with noise",10 dB,3,22,0.7760
+Video,10 dB,3,1,0.2430
+Video,10 dB,3,2,0.3530
+Video,10 dB,3,20,0.3500
+Video,10 dB,3,22,0.3770
+"Audio + video, equal weights",10 dB,3,1,0.6890
+"Audio + video, equal weights",10 dB,3,2,0.8920
+"Audio + video, equal weights",10 dB,3,20,0.6460
+"Audio + video, equal weights",10 dB,3,22,0.8190
+"Audio + video, fixed weight",10 dB,3,1,0.6660
+"Audio + video, fixed weight",10 dB,3,2,0.8780
+"Audio + video, fixed weight",10 dB,3,20,0.6410
+"Audio + video, fixed weight",10 dB,3,22,0.7980
+"Audio + video, adaptive weight",10 dB,3,1,0.6840
+"Audio + video, adaptive weight",10 dB,3,2,0.8870
+"Audio + video, adaptive weight",10 dB,3,20,0.6460
+"Audio + video, adaptive weight",10 dB,3,22,0.8140
+"Audio, trained on clean speech",5 dB,3,1,0.2400
+"Audio, trained on clean speech",5 dB,3,2,0.4160
+"Audio, trained on clean speech",5 dB,3,20,0.2140
+"Audio, trained on clean speech",5 dB,3,22,0.3670
+"Audio, trained with noise",5 dB,3,1,0.4620
+"Audio, trained with noise",5 dB,3,2,0.7320
+"Audio, trained with noise",5 dB,3,20,0.4020
+"Audio, trained with noise",5 dB,3,22,0.6950
+Video,5 dB,3,1,0.2430
+Video,5 dB,3,2,0.3530
+Video,5 dB,3,20,0.3500
+Video,5 dB,3,22,0.3770
+"Audio + video, equal weights",5 dB,3,1,0.5710
+"Audio + video, equal weights",5 dB,3,2,0.8240
+"Audio + video, equal weights",5 dB,3,20,0.5700
+"Audio + video, equal weights",5 dB,3,22,0.7560
+"Audio + video, fixed weight",5 dB,3,1,0.5440
+"Audio + video, fixed weight",5 dB,3,2,0.8120
+"Audio + video, fixed weight",5 dB,3,20,0.5550
+"Audio + video, fixed weight",5 dB,3,22,0.7400
+"Audio + video, adaptive weight",5 dB,3,1,0.5560
+"Audio + video, adaptive weight",5 dB,3,2,0.8210
+"Audio + video, adaptive weight",5 dB,3,20,0.5520
+"Audio + video, adaptive weight",5 dB,3,22,0.7490
+"Audio, trained on clean speech",0 dB,3,1,0.1250
+"Audio, trained on clean speech",0 dB,3,2,0.2590
+"Audio, trained on clean speech",0 dB,3,20,0.1370
+"Audio, trained on clean speech",0 dB,3,22,0.2290
+"Audio, trained with noise",0 dB,3,1,0.2700
+"Audio, trained with noise",0 dB,3,2,0.5500
+"Audio, trained with noise",0 dB,3,20,0.2720
+"Audio, trained with noise",0 dB,3,22,0.5250
+Video,0 dB,3,1,0.2430
+Video,0 dB,3,2,0.3530
+Video,0 dB,3,20,0.3500
+Video,0 dB,3,22,0.3770
+"Audio + video, equal weights",0 dB,3,1,0.4160
+"Audio + video, equal weights",0 dB,3,2,0.6860
+"Audio + video, equal weights",0 dB,3,20,0.4750
+"Audio + video, equal weights",0 dB,3,22,0.6530
+"Audio + video, fixed weight",0 dB,3,1,0.3980
+"Audio + video, fixed weight",0 dB,3,2,0.6740
+"Audio + video, fixed weight",0 dB,3,20,0.4770
+"Audio + video, fixed weight",0 dB,3,22,0.6340
+"Audio + video, adaptive weight",0 dB,3,1,0.4020
+"Audio + video, adaptive weight",0 dB,3,2,0.6740
+"Audio + video, adaptive weight",0 dB,3,20,0.4750
+"Audio + video, adaptive weight",0 dB,3,22,0.6430
+"Audio, trained on clean speech",-5 dB,3,1,0.0650
+"Audio, trained on clean speech",-5 dB,3,2,0.1370
+"Audio, trained on clean speech",-5 dB,3,20,0.0970
+"Audio, trained on clean speech",-5 dB,3,22,0.1380
+"Audio, trained with noise",-5 dB,3,1,0.1270
+"Audio, trained with noise",-5 dB,3,2,0.2970
+"Audio, trained with noise",-5 dB,3,20,0.1530
+"Audio, trained with noise",-5 dB,3,22,0.2870
+Video,-5 dB,3,1,0.2430
+Video,-5 dB,3,2,0.3530
+Video,-5 dB,3,20,0.3500
+Video,-5 dB,3,22,0.3770
+"Audio + video, equal weights",-5 dB,3,1,0.2900
+"Audio + video, equal weights",-5 dB,3,2,0.5170
+"Audio + video, equal weights",-5 dB,3,20,0.3780
+"Audio + video, equal weights",-5 dB,3,22,0.5180
+"Audio + video, fixed weight",-5 dB,3,1,0.3000
+"Audio + video, fixed weight",-5 dB,3,2,0.5170
+"Audio + video, fixed weight",-5 dB,3,20,0.3880
+"Audio + video, fixed weight",-5 dB,3,22,0.5150
+"Audio + video, adaptive weight",-5 dB,3,1,0.2950
+"Audio + video, adaptive weight",-5 dB,3,2,0.5140
+"Audio + video, adaptive weight",-5 dB,3,20,0.3860
+"Audio + video, adaptive weight",-5 dB,3,22,0.5150
+"Audio, trained on clean speech",-10 dB,3,1,0.0470
+"Audio, trained on clean speech",-10 dB,3,2,0.0880
+"Audio, trained on clean speech",-10 dB,3,20,0.0660
+"Audio, trained on clean speech",-10 dB,3,22,0.0800
+"Audio, trained with noise",-10 dB,3,1,0.0640
+"Audio, trained with noise",-10 dB,3,2,0.1410
+"Audio, trained with noise",-10 dB,3,20,0.0840
+"Audio, trained with noise",-10 dB,3,22,0.1100
+Video,-10 dB,3,1,0.2430
+Video,-10 dB,3,2,0.3530
+Video,-10 dB,3,20,0.3500
+Video,-10 dB,3,22,0.3770
+"Audio + video, equal weights",-10 dB,3,1,0.2330
+"Audio + video, equal weights",-10 dB,3,2,0.4060
+"Audio + video, equal weights",-10 dB,3,20,0.3190
+"Audio + video, equal weights",-10 dB,3,22,0.4060
+"Audio + video, fixed weight",-10 dB,3,1,0.2460
+"Audio + video, fixed weight",-10 dB,3,2,0.4210
+"Audio + video, fixed weight",-10 dB,3,20,0.3270
+"Audio + video, fixed weight",-10 dB,3,22,0.4230
+"Audio + video, adaptive weight",-10 dB,3,1,0.2460
+"Audio + video, adaptive weight",-10 dB,3,2,0.4200
+"Audio + video, adaptive weight",-10 dB,3,20,0.3230
+"Audio + video, adaptive weight",-10 dB,3,22,0.4210
